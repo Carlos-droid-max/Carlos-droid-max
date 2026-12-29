@@ -84,17 +84,3 @@ var carlos = Developer{
 <td width="25%" align="center">&#x1F916;<br/><b>AI as a teammate</b><br/><sub>Agents speed me up; I own the result</sub></td>
 <td width="25%" align="center">&#x1F510;<br/><b>Security by default</b><br/><sub>No secrets in code, audit before install</sub></td>
 </tr></table>
-
----
-
-### &#x1F4CA; GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=Carlos-droid-max&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&username=Carlos-droid-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
-<img src="https://streak-stats.demolab.com?user=Carlos-droid-max&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:0f2838,100:08101d&height=110&section=footer" width="100%" alt="Footer"/>
