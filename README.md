@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/carlos-amaral-1297a6353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/PicPay-Fullstack%20Developer-21C25E?style=for-the-badge" alt="PicPay"/>
 <img src="https://img.shields.io/badge/Open%20to-Remote-38BDF8?style=for-the-badge" alt="Open to Remote"/>
-<img src="https://komarev.com/ghpvc/?username=Carlos-droid-max&style=for-the-badge&color=0f2838&label=PROFILE+VIEWS" alt="Views"/>
+<img src="https://hits.sh/github.com/Carlos-droid-max.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=0f2838&labelColor=1e293b" alt="Views"/>
 
 </div>
 
@@ -91,8 +91,8 @@ var carlos = Developer{
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Carlos-droid-max&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlos-droid-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Carlos-droid-max&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&username=Carlos-droid-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 <img src="https://streak-stats.demolab.com?user=Carlos-droid-max&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
