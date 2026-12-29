@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101d,50:0f2838,100:2c5364&height=200&section=header&text=Carlos%20Amaral&fontSize=46&fontColor=f8fafc&animation=fadeIn&desc=Fullstack%20%26%20Mobile%20Developer%20%40%20PicPay&descAlignY=68&descSize=18" width="100%" alt="Carlos Amaral"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101d,50:0f2838,100:2c5364&height=200&section=header&text=Carlos%20Amaral&fontSize=46&fontColor=f8fafc&animation=fadeIn&desc=Fullstack%20%7C%20Mobile%20Developer%20%40%20PicPay&descAlignY=68&descSize=18" width="100%" alt="Carlos Amaral"/>
 
 <a href="https://github.com/Carlos-droid-max">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Go+(Gin)+%C2%B7+Angular+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;Building+multi-agent+AI+systems+with+LangGraph;Spec+first.+Tests+always.+Human-owned+code.;PT+%C2%B7+EN+(B2)+%C2%B7+ES+%C2%B7+%E6%97%A5%E6%9C%AC%E8%AA%9E+(learning)" alt="Typing SVG"/>
