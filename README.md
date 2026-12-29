@@ -2,16 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101d,50:0f2838,100:2c5364&height=200&section=header&text=Carlos%20Amaral&fontSize=46&fontColor=f8fafc&animation=fadeIn&desc=Fullstack%20%7C%20Mobile%20Developer%20%40%20PicPay&descAlignY=68&descSize=18" width="100%" alt="Carlos Amaral"/>
 
-<a href="https://github.com/Carlos-droid-max">
+<a href="https://github.com/CarlosAmaral-dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Go+(Gin)+%C2%B7+Angular+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;Building+multi-agent+AI+systems+with+LangGraph;Spec+first.+Tests+always.+Human-owned+code.;PT+%C2%B7+EN+(B2)+%C2%B7+ES+%C2%B7+%E6%97%A5%E6%9C%AC%E8%AA%9E+(learning)" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/carlos-amaral-1297a6353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/carlos-amaral-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/PicPay-Fullstack%20Developer-21C25E?style=for-the-badge" alt="PicPay"/>
 <img src="https://img.shields.io/badge/Open%20to-Remote-38BDF8?style=for-the-badge" alt="Open to Remote"/>
-<img src="https://hits.sh/github.com/Carlos-droid-max.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=0f2838&labelColor=1e293b" alt="Views"/>
+<img src="https://hits.sh/github.com/CarlosAmaral-dev.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=0f2838&labelColor=1e293b" alt="Views"/>
 
 </div>
 
@@ -71,7 +71,7 @@ var carlos = Developer{
 | :---: | :--- | :--- | :--- |
 | &#x1F501; | **[Volta &mdash; Mobile](https://github.com/app-volta/volta-mobile)** | Native Android app for industrial waste management &amp; AI triage (Gemini Vision, Firebase, Google Maps, Camera, Material Design 3) | Java &middot; Android &middot; Firebase &middot; Google Maps |
 | &#x1F501; | **[Volta &mdash; API Core](https://github.com/app-volta/volta-api-core)** | Backend REST API with Spring Boot, PostgreSQL (JPA) &amp; JWT auth | Java &middot; Spring Boot &middot; PostgreSQL &middot; JWT |
-| &#x1F510; | **[Fluxar &mdash; Anonymizer API](https://github.com/Carlos-droid-max/fluxar-anonymizer-api)** | Flask REST API for LGPD data anonymization &amp; pseudonymization with Argon2 hashing and Google Sheets integration | Python &middot; Flask &middot; Argon2 &middot; Pandas |
+| &#x1F510; | **[Fluxar &mdash; Anonymizer API](https://github.com/CarlosAmaral-dev/fluxar-anonymizer-api)** | Flask REST API for LGPD data anonymization &amp; pseudonymization with Argon2 hashing and Google Sheets integration | Python &middot; Flask &middot; Argon2 &middot; Pandas |
 | &#x1F916; | **Arctic** *(coming soon)* | Personal multi-agent assistant: guardrails, $0 fast path, router + 13 specialists, pgvector memory &mdash; 109 tests, 83% coverage | Python &middot; FastAPI &middot; LangGraph &middot; PostgreSQL &middot; Kotlin |
 
 ---
