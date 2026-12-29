@@ -69,9 +69,10 @@ var carlos = Developer{
 
 | | Project | What it is | Stack |
 | :---: | :--- | :--- | :--- |
+| &#x267F; | **[FunkoFabs &mdash; Web Accessibility](https://github.com/juwata/FunkoFabs)** | Team e-commerce where I led the WCAG accessibility study &amp; automated Google Lighthouse audits in Node.js (98/100 median Home, 98&ndash;100 Checkout) | Java &middot; Spring Boot &middot; Node.js &middot; Lighthouse &middot; WCAG |
 | &#x1F501; | **[Volta &mdash; Mobile](https://github.com/app-volta/volta-mobile)** | Native Android app for industrial waste management &amp; AI triage (Gemini Vision, Firebase, Google Maps, Camera, Material Design 3) | Java &middot; Android &middot; Firebase &middot; Google Maps |
 | &#x1F501; | **[Volta &mdash; API Core](https://github.com/app-volta/volta-api-core)** | Backend REST API with Spring Boot, PostgreSQL (JPA) &amp; JWT auth | Java &middot; Spring Boot &middot; PostgreSQL &middot; JWT |
-| &#x1F510; | **[Fluxar &mdash; Anonymizer API](https://github.com/CarlosAmaral-dev/fluxar-anonymizer-api)** | Flask REST API for LGPD data anonymization &amp; pseudonymization with Argon2 hashing and Google Sheets integration | Python &middot; Flask &middot; Argon2 &middot; Pandas |
+| &#x1F510; | **[Fluxar &mdash; Anonymizer API](https://github.com/CarlosAmaral-dev/fluxar-anonymizer-api)** | Flask REST API for LGPD data anonymization &amp; pseudonymization with Argon2 hashing &amp; Google Sheets (Product Owner on [Fluxar-NeoTech](https://github.com/Fluxar-NeoTech)) | Python &middot; Flask &middot; Argon2 &middot; Pandas |
 | &#x1F916; | **Arctic** *(coming soon)* | Personal multi-agent assistant: guardrails, $0 fast path, router + 13 specialists, pgvector memory &mdash; 109 tests, 83% coverage | Python &middot; FastAPI &middot; LangGraph &middot; PostgreSQL &middot; Kotlin |
 
 ---
