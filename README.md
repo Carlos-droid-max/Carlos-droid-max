@@ -10,7 +10,6 @@
 
 <a href="https://www.linkedin.com/in/carlos-amaral-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/PicPay-Fullstack%20Developer-21C25E?style=for-the-badge" alt="PicPay"/>
-<img src="https://img.shields.io/badge/Open%20to-Remote-38BDF8?style=for-the-badge" alt="Open to Remote"/>
 <img src="https://hits.sh/github.com/CarlosAmaral-dev.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=0f2838&labelColor=1e293b" alt="Views"/>
 
 </div>
