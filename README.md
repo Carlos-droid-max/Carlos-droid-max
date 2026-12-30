@@ -68,6 +68,7 @@ var carlos = Developer{
 
 | | Project | What it is | Stack |
 | :---: | :--- | :--- | :--- |
+| &#x1F9E0; | **[Assessor.AI](https://github.com/CarlosAmaral-dev/assessor-ai)** | Multi-agent personal assistant (finance &amp; schedule): intent router, specialists, LLM fallback (Groq Llama 3.3 &rarr; Gemini 2.5), 5 PostgreSQL tools &amp; FAISS RAG | Python &middot; LangChain &middot; LangGraph &middot; PostgreSQL &middot; FAISS |
 | &#x267F; | **[FunkoFabs &mdash; Web Accessibility](https://github.com/juwata/FunkoFabs)** | Team e-commerce where I led the WCAG accessibility study &amp; automated Google Lighthouse audits in Node.js (98/100 median Home, 98&ndash;100 Checkout) | Java &middot; Spring Boot &middot; Node.js &middot; Lighthouse &middot; WCAG |
 | &#x1F501; | **[Volta &mdash; Mobile](https://github.com/app-volta/volta-mobile)** | Native Android app for industrial waste management &amp; AI triage (Gemini Vision, Firebase, Google Maps, Camera, Material Design 3) | Java &middot; Android &middot; Firebase &middot; Google Maps |
 | &#x1F501; | **[Volta &mdash; API Core](https://github.com/app-volta/volta-api-core)** | Backend REST API with Spring Boot, PostgreSQL (JPA) &amp; JWT auth | Java &middot; Spring Boot &middot; PostgreSQL &middot; JWT |
